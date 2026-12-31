@@ -1,0 +1,16 @@
+name: Verify Cross-Border Finder
+on:
+  schedule:
+    - cron: "30 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check live CareJobs.Now cross-border endpoint
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" "https://carejobs.now/cross-border-healthcare-jobs?state=kansas&town=overland-park&miles=25")
+          echo "HTTP status: $code"
+          test "$code" -eq 200
