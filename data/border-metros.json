@@ -1,0 +1,1615 @@
+{
+  "generatedAt": "2026-12-31T02:30:48.761Z",
+  "license": "CC-BY-4.0",
+  "source": "https://carejobs.now/cross-border-healthcare-jobs",
+  "totalMultiStateCBSAs": 58,
+  "featuredMarkets": [
+    {
+      "label": "Overland Park, KS",
+      "metro": "Kansas City MO-KS",
+      "state": "kansas",
+      "town": "overland-park",
+      "license": "rn",
+      "miles": "25",
+      "note": "NLC ($0 extra)",
+      "crossBorderEligible": 1516,
+      "homeSide": 1282,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=kansas&town=overland-park&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "MO",
+          "nearestTown": "Loch Lloyd",
+          "miles": 7,
+          "badge": "NLC multistate (KS to MO, $0 extra)",
+          "canWork": true,
+          "openJobs": 1516
+        }
+      ]
+    },
+    {
+      "label": "Covington, KY",
+      "metro": "Cincinnati OH-KY-IN",
+      "state": "kentucky",
+      "town": "covington",
+      "license": "rn",
+      "miles": "25",
+      "note": "3-state NLC",
+      "crossBorderEligible": 1003,
+      "homeSide": 119,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=kentucky&town=covington&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "OH",
+          "nearestTown": "Delshire",
+          "miles": 5,
+          "badge": "NLC multistate (KY to OH, $0 extra)",
+          "canWork": true,
+          "openJobs": 974
+        },
+        {
+          "state": "IN",
+          "nearestTown": "Greendale",
+          "miles": 18,
+          "badge": "NLC multistate (KY to IN, $0 extra)",
+          "canWork": true,
+          "openJobs": 29
+        }
+      ]
+    },
+    {
+      "label": "Camden, NJ",
+      "metro": "Philadelphia PA-NJ-DE",
+      "state": "new-jersey",
+      "town": "camden",
+      "license": "rn",
+      "miles": "25",
+      "note": "4-state NLC",
+      "crossBorderEligible": 1273,
+      "homeSide": 358,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=new-jersey&town=camden&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "PA",
+          "nearestTown": "Philadelphia",
+          "miles": 5,
+          "badge": "NLC multistate (NJ to PA, $0 extra)",
+          "canWork": true,
+          "openJobs": 1267
+        },
+        {
+          "state": "DE",
+          "nearestTown": "Claymont",
+          "miles": 21,
+          "badge": "NLC multistate (NJ to DE, $0 extra)",
+          "canWork": true,
+          "openJobs": 6
+        }
+      ]
+    },
+    {
+      "label": "Rock Hill, SC",
+      "metro": "Charlotte NC-SC",
+      "state": "south-carolina",
+      "town": "rock-hill",
+      "license": "rn",
+      "miles": "35",
+      "note": "NLC ($0 extra)",
+      "crossBorderEligible": 606,
+      "homeSide": 395,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=south-carolina&town=rock-hill&license=rn&miles=35&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "NC",
+          "nearestTown": "Marvin",
+          "miles": 12,
+          "badge": "NLC multistate (SC to NC, $0 extra)",
+          "canWork": true,
+          "openJobs": 606
+        }
+      ]
+    },
+    {
+      "label": "New Albany, IN",
+      "metro": "Louisville KY-IN",
+      "state": "indiana",
+      "town": "new-albany",
+      "license": "rn",
+      "miles": "25",
+      "note": "NLC ($0 extra)",
+      "crossBorderEligible": 678,
+      "homeSide": 195,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=indiana&town=new-albany&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "KY",
+          "nearestTown": "Shively",
+          "miles": 8,
+          "badge": "NLC multistate (IN to KY, $0 extra)",
+          "canWork": true,
+          "openJobs": 678
+        }
+      ]
+    },
+    {
+      "label": "Southaven, MS",
+      "metro": "Memphis TN-MS-AR",
+      "state": "mississippi",
+      "town": "southaven",
+      "license": "rn",
+      "miles": "25",
+      "note": "3-state NLC",
+      "crossBorderEligible": 691,
+      "homeSide": 100,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=mississippi&town=southaven&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "TN",
+          "nearestTown": "Memphis",
+          "miles": 11,
+          "badge": "NLC multistate (MS to TN, $0 extra)",
+          "canWork": true,
+          "openJobs": 676
+        },
+        {
+          "state": "AR",
+          "nearestTown": "West Memphis",
+          "miles": 19,
+          "badge": "NLC multistate (MS to AR, $0 extra)",
+          "canWork": true,
+          "openJobs": 15
+        }
+      ]
+    },
+    {
+      "label": "Council Bluffs, IA",
+      "metro": "Omaha NE-IA",
+      "state": "iowa",
+      "town": "council-bluffs",
+      "license": "rn",
+      "miles": "25",
+      "note": "NLC ($0 extra)",
+      "crossBorderEligible": 581,
+      "homeSide": 96,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=iowa&town=council-bluffs&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "NE",
+          "nearestTown": "Bellevue",
+          "miles": 8,
+          "badge": "NLC multistate (IA to NE, $0 extra)",
+          "canWork": true,
+          "openJobs": 581
+        }
+      ]
+    },
+    {
+      "label": "Arlington, VA",
+      "metro": "Washington DC-VA-MD",
+      "state": "virginia",
+      "town": "arlington",
+      "license": "rn",
+      "miles": "25",
+      "note": "MD NLC, DC blocked",
+      "crossBorderEligible": 661,
+      "homeSide": 755,
+      "blockedByEndorsement": 495,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=virginia&town=arlington&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "DC",
+          "nearestTown": "Washington",
+          "miles": 5,
+          "badge": "Requires DC license ($280 endorsement fee)",
+          "canWork": false,
+          "openJobs": 495
+        },
+        {
+          "state": "MD",
+          "nearestTown": "Brookmont",
+          "miles": 5,
+          "badge": "NLC multistate (VA to MD, $0 extra)",
+          "canWork": true,
+          "openJobs": 661
+        }
+      ]
+    },
+    {
+      "label": "Vancouver, WA",
+      "metro": "Portland-Vancouver OR-WA",
+      "state": "washington",
+      "town": "vancouver",
+      "license": "pt",
+      "miles": "25",
+      "note": "PT Compact live",
+      "crossBorderEligible": 19,
+      "homeSide": 4,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=washington&town=vancouver&license=pt&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "OR",
+          "nearestTown": "Maywood Park",
+          "miles": 6,
+          "badge": "PT Compact (WA to OR, $147 privilege)",
+          "canWork": true,
+          "openJobs": 19
+        }
+      ]
+    },
+    {
+      "label": "Hudson, WI",
+      "metro": "Twin Cities MN-WI",
+      "state": "wisconsin",
+      "town": "hudson",
+      "license": "ot",
+      "miles": "35",
+      "note": "OT Compact live",
+      "crossBorderEligible": 4,
+      "homeSide": 0,
+      "blockedByEndorsement": 0,
+      "url": "https://carejobs.now/cross-border-healthcare-jobs?state=wisconsin&town=hudson&license=ot&miles=35&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027",
+      "neighbors": [
+        {
+          "state": "MN",
+          "nearestTown": "Lakeland Shores",
+          "miles": 2,
+          "badge": "OT Compact (WI to MN, $75 + state fee)",
+          "canWork": true,
+          "openJobs": 4
+        }
+      ]
+    }
+  ],
+  "nonCompactBorderTraps": [
+    {
+      "corridor": "Vancouver, WA -> Portland, OR",
+      "home": "WA",
+      "target": "OR",
+      "endorsementFee": "$295",
+      "note": "Oregon is not in NLC (PT Compact IS live for WA-OR)"
+    },
+    {
+      "corridor": "Arlington, VA -> Washington, DC",
+      "home": "VA",
+      "target": "DC",
+      "endorsementFee": "$280",
+      "note": "DC has pending NLC bill only (MD & WV ARE live NLC; PT Compact IS live in DC)"
+    },
+    {
+      "corridor": "Newark, NJ -> New York, NY",
+      "home": "NJ",
+      "target": "NY",
+      "endorsementFee": "$143",
+      "note": "New York is not in NLC or PT Compact"
+    },
+    {
+      "corridor": "St. Louis, MO -> Belleville, IL",
+      "home": "MO",
+      "target": "IL",
+      "endorsementFee": "$50",
+      "note": "Illinois is not in NLC or PT Compact"
+    },
+    {
+      "corridor": "Nashua, NH -> Boston, MA",
+      "home": "NH",
+      "target": "MA",
+      "endorsementFee": "$275",
+      "note": "Massachusetts enacted NLC but is not issuing multistate licenses yet"
+    }
+  ],
+  "metros": [
+    {
+      "cbsa": "35620",
+      "title": "New York-Newark-Jersey City, NY-NJ",
+      "kind": "metro",
+      "states": [
+        "NY",
+        "NJ"
+      ],
+      "population": 31103823,
+      "nlcMembers": [
+        "NJ"
+      ],
+      "ptMembers": [
+        "NJ"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=new-york&town=new-york&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "16980",
+      "title": "Chicago-Naperville-Elgin, IL-IN",
+      "kind": "metro",
+      "states": [
+        "IL",
+        "IN"
+      ],
+      "population": 8789252,
+      "nlcMembers": [
+        "IN"
+      ],
+      "ptMembers": [
+        "IN"
+      ],
+      "otMembers": [
+        "IN"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=illinois&town=chicago&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "37980",
+      "title": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+      "kind": "metro",
+      "states": [
+        "PA",
+        "NJ",
+        "DE",
+        "MD"
+      ],
+      "population": 6563726,
+      "nlcMembers": [
+        "PA",
+        "NJ",
+        "DE",
+        "MD"
+      ],
+      "ptMembers": [
+        "PA",
+        "NJ",
+        "DE",
+        "MD"
+      ],
+      "otMembers": [
+        "MD"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=pennsylvania&town=philadelphia&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "47900",
+      "title": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+      "kind": "metro",
+      "states": [
+        "DC",
+        "VA",
+        "MD",
+        "WV"
+      ],
+      "population": 5493786,
+      "nlcMembers": [
+        "VA",
+        "MD",
+        "WV"
+      ],
+      "ptMembers": [
+        "DC",
+        "VA",
+        "MD",
+        "WV"
+      ],
+      "otMembers": [
+        "VA",
+        "MD",
+        "WV"
+      ],
+      "slpMembers": [
+        "WV"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=district-of-columbia&town=washington&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "14460",
+      "title": "Boston-Cambridge-Newton, MA-NH",
+      "kind": "metro",
+      "states": [
+        "MA",
+        "NH"
+      ],
+      "population": 5046382,
+      "nlcMembers": [
+        "NH"
+      ],
+      "ptMembers": [
+        "NH"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=massachusetts&town=boston&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "33460",
+      "title": "Minneapolis-St. Paul-Bloomington, MN-WI",
+      "kind": "metro",
+      "states": [
+        "MN",
+        "WI"
+      ],
+      "population": 3461063,
+      "nlcMembers": [
+        "WI"
+      ],
+      "ptMembers": [
+        "WI"
+      ],
+      "otMembers": [
+        "MN",
+        "WI"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=minnesota&town=minneapolis&license=ot&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "17140",
+      "title": "Cincinnati, OH-KY-IN",
+      "kind": "metro",
+      "states": [
+        "OH",
+        "KY",
+        "IN"
+      ],
+      "population": 2392597,
+      "nlcMembers": [
+        "OH",
+        "KY",
+        "IN"
+      ],
+      "ptMembers": [
+        "OH",
+        "KY",
+        "IN"
+      ],
+      "otMembers": [
+        "OH",
+        "IN"
+      ],
+      "slpMembers": [
+        "OH"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=ohio&town=cincinnati&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "38900",
+      "title": "Portland-Vancouver-Hillsboro, OR-WA",
+      "kind": "metro",
+      "states": [
+        "OR",
+        "WA"
+      ],
+      "population": 2209730,
+      "nlcMembers": [
+        "WA"
+      ],
+      "ptMembers": [
+        "OR",
+        "WA"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=oregon&town=portland&license=pt&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "41180",
+      "title": "St. Louis, MO-IL",
+      "kind": "metro",
+      "states": [
+        "MO",
+        "IL"
+      ],
+      "population": 2175485,
+      "nlcMembers": [
+        "MO"
+      ],
+      "ptMembers": [
+        "MO"
+      ],
+      "otMembers": [
+        "MO"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=missouri&town=st-louis&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "28140",
+      "title": "Kansas City, MO-KS",
+      "kind": "metro",
+      "states": [
+        "MO",
+        "KS"
+      ],
+      "population": 2025146,
+      "nlcMembers": [
+        "MO",
+        "KS"
+      ],
+      "ptMembers": [
+        "MO",
+        "KS"
+      ],
+      "otMembers": [
+        "MO"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=missouri&town=kansas-city&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "16740",
+      "title": "Charlotte-Concord-Gastonia, NC-SC",
+      "kind": "metro",
+      "states": [
+        "NC",
+        "SC"
+      ],
+      "population": 2006453,
+      "nlcMembers": [
+        "NC",
+        "SC"
+      ],
+      "ptMembers": [
+        "NC",
+        "SC"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=north-carolina&town=charlotte&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "39300",
+      "title": "Providence-Warwick, RI-MA",
+      "kind": "metro",
+      "states": [
+        "RI",
+        "MA"
+      ],
+      "population": 1804265,
+      "nlcMembers": [
+        "RI"
+      ],
+      "ptMembers": [],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=rhode-island&town=providence&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "47260",
+      "title": "Virginia Beach-Chesapeake-Norfolk, VA-NC",
+      "kind": "metro",
+      "states": [
+        "VA",
+        "NC"
+      ],
+      "population": 1543913,
+      "nlcMembers": [
+        "VA",
+        "NC"
+      ],
+      "ptMembers": [
+        "VA",
+        "NC"
+      ],
+      "otMembers": [
+        "VA"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=virginia&town=virginia-beach&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "32820",
+      "title": "Memphis, TN-MS-AR",
+      "kind": "metro",
+      "states": [
+        "TN",
+        "MS",
+        "AR"
+      ],
+      "population": 1081018,
+      "nlcMembers": [
+        "TN",
+        "MS",
+        "AR"
+      ],
+      "ptMembers": [
+        "TN",
+        "MS",
+        "AR"
+      ],
+      "otMembers": [
+        "TN",
+        "MS",
+        "AR"
+      ],
+      "slpMembers": [
+        "TN",
+        "MS"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=tennessee&town=memphis&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "31140",
+      "title": "Louisville/Jefferson County, KY-IN",
+      "kind": "metro",
+      "states": [
+        "KY",
+        "IN"
+      ],
+      "population": 1069939,
+      "nlcMembers": [
+        "KY",
+        "IN"
+      ],
+      "ptMembers": [
+        "KY",
+        "IN"
+      ],
+      "otMembers": [
+        "IN"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=kentucky&town=louisville&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "10900",
+      "title": "Allentown-Bethlehem-Easton, PA-NJ",
+      "kind": "metro",
+      "states": [
+        "PA",
+        "NJ"
+      ],
+      "population": 939393,
+      "nlcMembers": [
+        "PA",
+        "NJ"
+      ],
+      "ptMembers": [
+        "PA",
+        "NJ"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=pennsylvania&town=allentown&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "36540",
+      "title": "Omaha, NE-IA",
+      "kind": "metro",
+      "states": [
+        "NE",
+        "IA"
+      ],
+      "population": 767995,
+      "nlcMembers": [
+        "NE",
+        "IA"
+      ],
+      "ptMembers": [
+        "NE",
+        "IA"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=nebraska&town=omaha&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "12260",
+      "title": "Augusta-Richmond County, GA-SC",
+      "kind": "metro",
+      "states": [
+        "GA",
+        "SC"
+      ],
+      "population": 406425,
+      "nlcMembers": [
+        "GA",
+        "SC"
+      ],
+      "ptMembers": [
+        "GA",
+        "SC"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=georgia&town=augusta&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "16860",
+      "title": "Chattanooga, TN-GA",
+      "kind": "metro",
+      "states": [
+        "TN",
+        "GA"
+      ],
+      "population": 367496,
+      "nlcMembers": [
+        "TN",
+        "GA"
+      ],
+      "ptMembers": [
+        "TN",
+        "GA"
+      ],
+      "otMembers": [
+        "TN"
+      ],
+      "slpMembers": [
+        "TN"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=tennessee&town=chattanooga&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "19340",
+      "title": "Davenport-Moline-Rock Island, IA-IL",
+      "kind": "metro",
+      "states": [
+        "IA",
+        "IL"
+      ],
+      "population": 331383,
+      "nlcMembers": [
+        "IA"
+      ],
+      "ptMembers": [
+        "IA"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=iowa&town=davenport&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "17980",
+      "title": "Columbus, GA-AL",
+      "kind": "metro",
+      "states": [
+        "GA",
+        "AL"
+      ],
+      "population": 268938,
+      "nlcMembers": [
+        "GA",
+        "AL"
+      ],
+      "ptMembers": [
+        "GA",
+        "AL"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=georgia&town=columbus&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "43620",
+      "title": "Sioux Falls, SD-MN",
+      "kind": "metro",
+      "states": [
+        "SD",
+        "MN"
+      ],
+      "population": 263939,
+      "nlcMembers": [
+        "SD"
+      ],
+      "ptMembers": [
+        "SD"
+      ],
+      "otMembers": [
+        "MN"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=south-dakota&town=sioux-falls&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "43780",
+      "title": "South Bend-Mishawaka, IN-MI",
+      "kind": "metro",
+      "states": [
+        "IN",
+        "MI"
+      ],
+      "population": 258789,
+      "nlcMembers": [
+        "IN"
+      ],
+      "ptMembers": [
+        "IN"
+      ],
+      "otMembers": [
+        "IN"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=indiana&town=south-bend&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "22020",
+      "title": "Fargo, ND-MN",
+      "kind": "metro",
+      "states": [
+        "ND",
+        "MN"
+      ],
+      "population": 242464,
+      "nlcMembers": [
+        "ND"
+      ],
+      "ptMembers": [
+        "ND"
+      ],
+      "otMembers": [
+        "MN"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=north-dakota&town=fargo&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "17300",
+      "title": "Clarksville, TN-KY",
+      "kind": "metro",
+      "states": [
+        "TN",
+        "KY"
+      ],
+      "population": 233274,
+      "nlcMembers": [
+        "TN",
+        "KY"
+      ],
+      "ptMembers": [
+        "TN",
+        "KY"
+      ],
+      "otMembers": [
+        "TN"
+      ],
+      "slpMembers": [
+        "TN"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=tennessee&town=clarksville&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "30150",
+      "title": "Lebanon-Claremont, NH-VT",
+      "kind": "micro",
+      "states": [
+        "NH",
+        "VT"
+      ],
+      "population": 231527,
+      "nlcMembers": [
+        "NH",
+        "VT"
+      ],
+      "ptMembers": [
+        "NH",
+        "VT"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=new-hampshire&town=lebanon&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "26580",
+      "title": "Huntington-Ashland, WV-KY-OH",
+      "kind": "metro",
+      "states": [
+        "WV",
+        "KY",
+        "OH"
+      ],
+      "population": 213779,
+      "nlcMembers": [
+        "WV",
+        "KY",
+        "OH"
+      ],
+      "ptMembers": [
+        "WV",
+        "KY",
+        "OH"
+      ],
+      "otMembers": [
+        "WV",
+        "OH"
+      ],
+      "slpMembers": [
+        "WV",
+        "OH"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=west-virginia&town=huntington&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "20260",
+      "title": "Duluth, MN-WI",
+      "kind": "metro",
+      "states": [
+        "MN",
+        "WI"
+      ],
+      "population": 212706,
+      "nlcMembers": [
+        "WI"
+      ],
+      "ptMembers": [
+        "WI"
+      ],
+      "otMembers": [
+        "MN",
+        "WI"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=minnesota&town=duluth&license=ot&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "22900",
+      "title": "Fort Smith, AR-OK",
+      "kind": "metro",
+      "states": [
+        "AR",
+        "OK"
+      ],
+      "population": 171145,
+      "nlcMembers": [
+        "AR",
+        "OK"
+      ],
+      "ptMembers": [
+        "AR",
+        "OK"
+      ],
+      "otMembers": [
+        "AR"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=arkansas&town=fort-smith&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "28700",
+      "title": "Kingsport-Bristol, TN-VA",
+      "kind": "metro",
+      "states": [
+        "TN",
+        "VA"
+      ],
+      "population": 161844,
+      "nlcMembers": [
+        "TN",
+        "VA"
+      ],
+      "ptMembers": [
+        "TN",
+        "VA"
+      ],
+      "otMembers": [
+        "TN",
+        "VA"
+      ],
+      "slpMembers": [
+        "TN"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=tennessee&town=kingsport&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "29100",
+      "title": "La Crosse-Onalaska, WI-MN",
+      "kind": "metro",
+      "states": [
+        "WI",
+        "MN"
+      ],
+      "population": 144991,
+      "nlcMembers": [
+        "WI"
+      ],
+      "ptMembers": [
+        "WI"
+      ],
+      "otMembers": [
+        "WI",
+        "MN"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=wisconsin&town=la-crosse&license=ot&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "30860",
+      "title": "Logan, UT-ID",
+      "kind": "metro",
+      "states": [
+        "UT",
+        "ID"
+      ],
+      "population": 143929,
+      "nlcMembers": [
+        "UT",
+        "ID"
+      ],
+      "ptMembers": [
+        "UT"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=utah&town=logan&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "27900",
+      "title": "Joplin, MO-KS",
+      "kind": "metro",
+      "states": [
+        "MO",
+        "KS"
+      ],
+      "population": 137441,
+      "nlcMembers": [
+        "MO",
+        "KS"
+      ],
+      "ptMembers": [
+        "MO",
+        "KS"
+      ],
+      "otMembers": [
+        "MO"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=missouri&town=joplin&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "25180",
+      "title": "Hagerstown-Martinsburg, MD-WV",
+      "kind": "metro",
+      "states": [
+        "MD",
+        "WV"
+      ],
+      "population": 129167,
+      "nlcMembers": [
+        "MD",
+        "WV"
+      ],
+      "ptMembers": [
+        "MD",
+        "WV"
+      ],
+      "otMembers": [
+        "MD",
+        "WV"
+      ],
+      "slpMembers": [
+        "WV"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=maryland&town=hagerstown&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "48540",
+      "title": "Wheeling, WV-OH",
+      "kind": "metro",
+      "states": [
+        "WV",
+        "OH"
+      ],
+      "population": 128689,
+      "nlcMembers": [
+        "WV",
+        "OH"
+      ],
+      "ptMembers": [
+        "WV",
+        "OH"
+      ],
+      "otMembers": [
+        "WV",
+        "OH"
+      ],
+      "slpMembers": [
+        "WV",
+        "OH"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=west-virginia&town=wheeling&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "43580",
+      "title": "Sioux City, IA-NE-SD",
+      "kind": "metro",
+      "states": [
+        "IA",
+        "NE",
+        "SD"
+      ],
+      "population": 127830,
+      "nlcMembers": [
+        "IA",
+        "NE",
+        "SD"
+      ],
+      "ptMembers": [
+        "IA",
+        "NE",
+        "SD"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=iowa&town=sioux-city&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "48260",
+      "title": "Weirton-Steubenville, WV-OH",
+      "kind": "metro",
+      "states": [
+        "WV",
+        "OH"
+      ],
+      "population": 103963,
+      "nlcMembers": [
+        "WV",
+        "OH"
+      ],
+      "ptMembers": [
+        "WV",
+        "OH"
+      ],
+      "otMembers": [
+        "WV",
+        "OH"
+      ],
+      "slpMembers": [
+        "WV",
+        "OH"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=west-virginia&town=weirton&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "45500",
+      "title": "Texarkana, TX-AR",
+      "kind": "metro",
+      "states": [
+        "TX",
+        "AR"
+      ],
+      "population": 95387,
+      "nlcMembers": [
+        "TX",
+        "AR"
+      ],
+      "ptMembers": [
+        "TX",
+        "AR"
+      ],
+      "otMembers": [
+        "AR"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=texas&town=texarkana&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "41140",
+      "title": "St. Joseph, MO-KS",
+      "kind": "metro",
+      "states": [
+        "MO",
+        "KS"
+      ],
+      "population": 88618,
+      "nlcMembers": [
+        "MO",
+        "KS"
+      ],
+      "ptMembers": [
+        "MO",
+        "KS"
+      ],
+      "otMembers": [
+        "MO"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=missouri&town=st-joseph&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "24220",
+      "title": "Grand Forks, ND-MN",
+      "kind": "metro",
+      "states": [
+        "ND",
+        "MN"
+      ],
+      "population": 85708,
+      "nlcMembers": [
+        "ND"
+      ],
+      "ptMembers": [
+        "ND"
+      ],
+      "otMembers": [
+        "MN"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=north-dakota&town=grand-forks&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "16020",
+      "title": "Cape Girardeau, MO-IL",
+      "kind": "metro",
+      "states": [
+        "MO",
+        "IL"
+      ],
+      "population": 61889,
+      "nlcMembers": [
+        "MO"
+      ],
+      "ptMembers": [
+        "MO"
+      ],
+      "otMembers": [
+        "MO"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=missouri&town=cape-girardeau&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "29300",
+      "title": "LaGrange, GA-AL",
+      "kind": "micro",
+      "states": [
+        "GA",
+        "AL"
+      ],
+      "population": 61357,
+      "nlcMembers": [
+        "GA",
+        "AL"
+      ],
+      "ptMembers": [
+        "GA",
+        "AL"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=georgia&town=lagrange&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "37140",
+      "title": "Paducah, KY-IL",
+      "kind": "metro",
+      "states": [
+        "KY",
+        "IL"
+      ],
+      "population": 59098,
+      "nlcMembers": [
+        "KY"
+      ],
+      "ptMembers": [
+        "KY"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=kentucky&town=paducah&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "30300",
+      "title": "Lewiston, ID-WA",
+      "kind": "metro",
+      "states": [
+        "ID",
+        "WA"
+      ],
+      "population": 57623,
+      "nlcMembers": [
+        "ID",
+        "WA"
+      ],
+      "ptMembers": [
+        "WA"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=idaho&town=lewiston&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "31940",
+      "title": "Marinette, WI-MI",
+      "kind": "micro",
+      "states": [
+        "WI",
+        "MI"
+      ],
+      "population": 56282,
+      "nlcMembers": [
+        "WI"
+      ],
+      "ptMembers": [
+        "WI"
+      ],
+      "otMembers": [
+        "WI"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=wisconsin&town=marinette&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "14940",
+      "title": "Brigham City, UT-ID",
+      "kind": "micro",
+      "states": [
+        "UT",
+        "ID"
+      ],
+      "population": 56274,
+      "nlcMembers": [
+        "UT",
+        "ID"
+      ],
+      "ptMembers": [
+        "UT"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=utah&town=brigham-city&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "19060",
+      "title": "Cumberland, MD-WV",
+      "kind": "micro",
+      "states": [
+        "MD",
+        "WV"
+      ],
+      "population": 55516,
+      "nlcMembers": [
+        "MD",
+        "WV"
+      ],
+      "ptMembers": [
+        "MD",
+        "WV"
+      ],
+      "otMembers": [
+        "MD",
+        "WV"
+      ],
+      "slpMembers": [
+        "WV"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=maryland&town=cumberland&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "39500",
+      "title": "Quincy, IL-MO",
+      "kind": "micro",
+      "states": [
+        "IL",
+        "MO"
+      ],
+      "population": 50822,
+      "nlcMembers": [
+        "MO"
+      ],
+      "ptMembers": [
+        "MO"
+      ],
+      "otMembers": [
+        "MO"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=illinois&town=quincy&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "23820",
+      "title": "Gardnerville Ranchos, NV-CA",
+      "kind": "micro",
+      "states": [
+        "NV",
+        "CA"
+      ],
+      "population": 45776,
+      "nlcMembers": [],
+      "ptMembers": [
+        "NV"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=nevada&town=gardnerville-ranchos&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "14140",
+      "title": "Bluefield, WV-VA",
+      "kind": "micro",
+      "states": [
+        "WV",
+        "VA"
+      ],
+      "population": 42018,
+      "nlcMembers": [
+        "WV",
+        "VA"
+      ],
+      "ptMembers": [
+        "WV",
+        "VA"
+      ],
+      "otMembers": [
+        "WV",
+        "VA"
+      ],
+      "slpMembers": [
+        "WV"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=west-virginia&town=bluefield&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "49020",
+      "title": "Winchester, VA-WV",
+      "kind": "metro",
+      "states": [
+        "VA",
+        "WV"
+      ],
+      "population": 39960,
+      "nlcMembers": [
+        "VA",
+        "WV"
+      ],
+      "ptMembers": [
+        "VA",
+        "WV"
+      ],
+      "otMembers": [
+        "VA",
+        "WV"
+      ],
+      "slpMembers": [
+        "WV"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=virginia&town=winchester&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "36620",
+      "title": "Ontario, OR-ID",
+      "kind": "micro",
+      "states": [
+        "OR",
+        "ID"
+      ],
+      "population": 34763,
+      "nlcMembers": [
+        "ID"
+      ],
+      "ptMembers": [
+        "OR"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=oregon&town=ontario&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "15460",
+      "title": "Burlington, IA-IL",
+      "kind": "micro",
+      "states": [
+        "IA",
+        "IL"
+      ],
+      "population": 33333,
+      "nlcMembers": [
+        "IA"
+      ],
+      "ptMembers": [
+        "IA"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=iowa&town=burlington&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "27020",
+      "title": "Iron Mountain, MI-WI",
+      "kind": "micro",
+      "states": [
+        "MI",
+        "WI"
+      ],
+      "population": 29658,
+      "nlcMembers": [
+        "WI"
+      ],
+      "ptMembers": [
+        "WI"
+      ],
+      "otMembers": [
+        "WI"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=michigan&town=iron-mountain&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "35020",
+      "title": "Natchez, MS-LA",
+      "kind": "micro",
+      "states": [
+        "MS",
+        "LA"
+      ],
+      "population": 27828,
+      "nlcMembers": [
+        "MS",
+        "LA"
+      ],
+      "ptMembers": [
+        "MS",
+        "LA"
+      ],
+      "otMembers": [
+        "MS"
+      ],
+      "slpMembers": [
+        "MS",
+        "LA"
+      ],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=mississippi&town=natchez&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "27220",
+      "title": "Jackson, WY-ID",
+      "kind": "micro",
+      "states": [
+        "WY",
+        "ID"
+      ],
+      "population": 25732,
+      "nlcMembers": [
+        "WY",
+        "ID"
+      ],
+      "ptMembers": [],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=wyoming&town=jackson&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "21740",
+      "title": "Evanston, WY-UT",
+      "kind": "micro",
+      "states": [
+        "WY",
+        "UT"
+      ],
+      "population": 17793,
+      "nlcMembers": [
+        "WY",
+        "UT"
+      ],
+      "ptMembers": [
+        "UT"
+      ],
+      "otMembers": [],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=wyoming&town=evanston&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    },
+    {
+      "cbsa": "47420",
+      "title": "Wahpeton, ND-MN",
+      "kind": "micro",
+      "states": [
+        "ND",
+        "MN"
+      ],
+      "population": 13845,
+      "nlcMembers": [
+        "ND"
+      ],
+      "ptMembers": [
+        "ND"
+      ],
+      "otMembers": [
+        "MN"
+      ],
+      "slpMembers": [],
+      "liveSearchUrl": "https://carejobs.now/cross-border-healthcare-jobs?state=north-dakota&town=wahpeton&license=rn&miles=25&utm_source=github&utm_medium=referral&utm_campaign=cross-border-compact-2027"
+    }
+  ]
+}
